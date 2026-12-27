@@ -1,0 +1,15 @@
+nnwave
+nnwave.exe
+dist/
+*_20*/
+*.mscz_*
+!Edge Cases Demo.mscz_FILES/
+EdgeCasesDemo_test_copy.mscz
+/tmp/
+requirements.txt
+tutorial.txt
+codedocs.txt
+.claude/
+.cursor/
+.mscbackup/
+Edge Cases Demo.mscz_FILES/

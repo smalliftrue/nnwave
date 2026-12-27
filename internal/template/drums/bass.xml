@@ -1,0 +1,31 @@
+<percussionPanelColumns>8</percussionPanelColumns>
+<Drum pitch="63">
+          <head>cross</head>
+          <line>0</line>
+          <voice>0</voice>
+          <name>Unison Rims</name>
+          <stem>1</stem>
+          <shortcut>C</shortcut>
+          <panelRow>1</panelRow>
+          <panelColumn>2</panelColumn>
+          </Drum>
+<Drum pitch="87">
+          <head>cross</head>
+          <line>-2</line>
+          <voice>0</voice>
+          <name>Mallet Click</name>
+          <stem>1</stem>
+          <shortcut>D</shortcut>
+          <panelRow>1</panelRow>
+          <panelColumn>4</panelColumn>
+          </Drum>
+<Drum pitch="90">
+          <head>normal</head>
+          <line>0</line>
+          <voice>0</voice>
+          <name>Unison Hit</name>
+          <stem>1</stem>
+          <shortcut>B</shortcut>
+          <panelRow>0</panelRow>
+          <panelColumn>5</panelColumn>
+          </Drum>
